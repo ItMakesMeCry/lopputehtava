@@ -47,7 +47,7 @@ h1, h2, h3, .navbar-brand {
 .hero {
   position: relative;
   min-height: 68vh;
-  background: url("kuvat/luova15.jpg") center top / cover no-repeat;
+  background: url("kuvat/paakuva.jpg") center top / cover no-repeat;
   color: #fff;
 }
 .hero-overlay {
