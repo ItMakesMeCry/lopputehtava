@@ -81,6 +81,7 @@ h1, h2, h3, .navbar-brand {
 
 .py-lg-6 { padding-top: 7rem; padding-bottom: 7rem; }
 .intro-section { background: var(--paper); }
+
 /* Esittelyosion otsikko ja teksti. */
 .intro-image { width: 100%; min-height: 520px; object-fit: cover; }
 .section-title {
