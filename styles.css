@@ -46,7 +46,7 @@ h1, h2, h3, .navbar-brand {
 
 .hero {
   position: relative;
-  min-height: 68vh;
+  min-height: 58vh;
   background: url("kuvat/paakuva.jpg") center top / cover no-repeat;
   color: #fff;
 }
@@ -315,7 +315,7 @@ footer a svg { display: block; }
   .navbar-collapse { padding: 1rem 0 1.5rem; }
   .nav-link { margin: 0; border-bottom: 0; }
   .nav-link.active { border-bottom: 0; }
-  .hero { min-height: 520px; }
+  .hero { min-height: 420px; }
   .intro-image { min-height: 420px; }
   .work-image { height: 280px; }
 }
@@ -324,7 +324,7 @@ footer a svg { display: block; }
   body { padding-top: 68px; }
   .navbar { min-height: 68px; }
   .navbar-brand { font-size: 0.95rem; }
-  .hero { min-height: 460px; }
+  .hero { min-height: 360px; }
   .hero h1 { font-size: 2.75rem; }
   .hero-copy { padding-bottom: 0; }
   .py-lg-6 { padding-top: 4.5rem; padding-bottom: 4.5rem; }
