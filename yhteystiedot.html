@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ota yhteyttä Purple Cry Photoon.">
+  <title>Yhteystiedot | Purple Cry Photo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="Päävalikko">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">PURPLE CRY PHOTO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Näytä valikko">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Etusivu</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="yhteystiedot.html">Yhteystiedot</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Yhteystiedot</h1>
+    </div>
+  </header>
+
+  <main class="contact-section py-5 py-lg-6">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <h2 class="section-title">Kerro ideastasi!</h2>
+          <p class="mt-4">Varaa kuvaukseen aika sähköpostitse tai  lomakkeella. Vastaan yleensä jo saman päivän aikana!</p>
+          <div class="contact-details mt-5">
+            <p><span>Sähköposti</span><a href="mailto:purplecryphoto@gmail.com">purplecryphoto@gmail.com</a></p>
+            <p><span>Puhelin</span><a href="tel:+358401234567">040 123 4567</a></p>
+          </div>
+        </div>
+        <div class="col-lg-7 offset-lg-1">
+          <form class="contact-form">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <label for="name" class="form-label">Nimi</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Sähköposti</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Viesti</label>
+                <textarea class="form-control" id="message" name="message" rows="6" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-dark btn-lg">Lähetä viesti</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">© 2026 Purple Cry Photo</p>
+      <div><a href="https://www.instagram.com/purplecryphoto/" target="_blank" rel="noopener noreferrer" aria-label="Purple Cry Photo Instagramissa"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
