@@ -321,6 +321,22 @@ footer a svg { display: block; }
   font-size: 0.95rem;
 }
 
+.action-button {
+  border: 1px solid var(--paper);
+  border-radius: 999px;
+  padding: 0.85rem 1.5rem;
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 0.95rem;
+}
+.action-button:hover,
+.action-button:focus {
+  border-color: #fff;
+  color: var(--ink);
+  background: #fff;
+}
+.hero .action-button { margin-top: 2rem; }
+
 @media (max-width: 991.98px) {
   /* Mobiili- ja tablet-näkymien navigaatio ja kuvat. */
   .navbar-collapse { padding: 1rem 0 1.5rem; }
@@ -345,4 +361,10 @@ footer a svg { display: block; }
   .page-header { min-height: 220px; }
   footer { text-align: center; }
   footer a { margin: 0 0.75rem; }
+
+  /* Lisää hieman tilaa teksteille puhelimen reunoille. */
+  .container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
 }
